@@ -9,13 +9,3 @@ id_partita,id_giocatore,squadra,ruolo,gol,assist,autogol,parate_miracolose,pali_
 2026-27-001,emanuele-angelini,B,MD,5,2,0,0,,2026-11-13,2026-27,Squadra Blu,12,15,S
 2026-27-001,francesco-toso,B,P,0,0,0,2,,2026-11-13,2026-27,Squadra Blu,12,15,S
 2026-27-001,federico-sampogna,B,D,1,1,0,0,,2026-11-13,2026-27,Squadra Blu,12,15,S
-2026-27-002,riccardo-novelli,A,,2,0,0,0,,2026-11-19,2026-27,Carpe assassine,8,4,V
-2026-27-002,luca-termine,A,,1,1,0,0,,2026-11-19,2026-27,Carpe assassine,8,4,V
-2026-27-002,davide-petrecca,A,,0,1,0,0,,2026-11-19,2026-27,Carpe assassine,8,4,V
-2026-27-002,simone-grosso,A,,5,2,0,0,,2026-11-19,2026-27,Carpe assassine,8,4,V
-2026-27-002,luca-bianchi,A,P,0,0,0,2,,2026-11-19,2026-27,Carpe assassine,8,4,V
-2026-27-002,luigi-poggi,B,,0,2,0,0,,2026-11-19,2026-27,Marmotte urlanti,4,8,S
-2026-27-002,martino-menchinelli,B,,2,2,0,0,,2026-11-19,2026-27,Marmotte urlanti,4,8,S
-2026-27-002,giacomo-mancuso,B,,2,1,0,0,,2026-11-19,2026-27,Marmotte urlanti,4,8,S
-2026-27-002,emanuele-angelini,B,,0,2,0,0,,2026-11-19,2026-27,Marmotte urlanti,4,8,S
-2026-27-002,francesco-toso,B,P,0,0,0,4,,2026-11-19,2026-27,Marmotte urlanti,4,8,S
