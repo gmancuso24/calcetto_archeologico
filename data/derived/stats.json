@@ -7,7 +7,7 @@
    "soprannome": "",
    "ruolo_abituale": "",
    "attivo": "1",
-   "foto": ""
+   "foto": "assets/foto/luigi-poggi.jpg"
   },
   {
    "id_giocatore": "luca-bianchi",
@@ -16,7 +16,7 @@
    "soprannome": "",
    "ruolo_abituale": "P",
    "attivo": "1",
-   "foto": ""
+   "foto": "assets/foto/luca-bianchi.jpg"
   },
   {
    "id_giocatore": "riccardo-novelli",
@@ -34,7 +34,7 @@
    "soprannome": "",
    "ruolo_abituale": "",
    "attivo": "1",
-   "foto": ""
+   "foto": "assets/foto/davide-petrecca.jpg"
   },
   {
    "id_giocatore": "martino-menchinelli",
@@ -43,7 +43,7 @@
    "soprannome": "",
    "ruolo_abituale": "",
    "attivo": "1",
-   "foto": ""
+   "foto": "assets/foto/martino-menchinelli.jpg"
   },
   {
    "id_giocatore": "giacomo-mancuso",
@@ -61,7 +61,7 @@
    "soprannome": "",
    "ruolo_abituale": "",
    "attivo": "1",
-   "foto": ""
+   "foto": "assets/foto/emanuele-angelini.jpg"
   },
   {
    "id_giocatore": "francesco-toso",
@@ -70,7 +70,7 @@
    "soprannome": "",
    "ruolo_abituale": "P",
    "attivo": "1",
-   "foto": ""
+   "foto": "assets/foto/francesco-toso.jpg"
   },
   {
    "id_giocatore": "federico-sampogna",
@@ -106,7 +106,7 @@
    "soprannome": "",
    "ruolo_abituale": "",
    "attivo": "1",
-   "foto": ""
+   "foto": "assets/foto/luca-termine.jpg"
   },
   {
    "id_giocatore": "simone-grosso",
@@ -115,7 +115,7 @@
    "soprannome": "",
    "ruolo_abituale": "",
    "attivo": "1",
-   "foto": ""
+   "foto": "assets/foto/simone-grosso.jpg"
   },
   {
    "id_giocatore": "giacomo-crescenzi",
